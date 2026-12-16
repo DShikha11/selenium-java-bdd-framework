@@ -21,6 +21,7 @@
     <!-- Cucumber reports need this next to jackson-databind -->
     <dependency><groupId>com.fasterxml.jackson.datatype</groupId><artifactId>jackson-datatype-jdk8</artifactId><version>2.23.1</version><scope>test</scope></dependency>
     <dependency><groupId>io.rest-assured</groupId><artifactId>rest-assured</artifactId><version>7.0.0</version><scope>test</scope></dependency>
+    <dependency><groupId>io.rest-assured</groupId><artifactId>json-path-gpath</artifactId><version>7.0.0</version><scope>test</scope></dependency>
     <dependency><groupId>org.testng</groupId><artifactId>testng</artifactId><version>7.12.0</version><scope>test</scope></dependency>
     <dependency><groupId>org.slf4j</groupId><artifactId>slf4j-nop</artifactId><version>2.0.20</version><scope>test</scope></dependency>
   </dependencies>
